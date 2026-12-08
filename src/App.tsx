@@ -9,7 +9,7 @@ import { Footer } from './components/Footer'
 import { Header } from './components/Header'
 import { Hero } from './components/Hero'
 import { Marquee } from './components/Marquee'
-import { PartnerQuotes } from './components/PartnerQuotes'
+import { PartnerInvitation } from './components/PartnerInvitation'
 import { PriceListViewer } from './components/PriceListViewer'
 import { ProductCategories } from './components/ProductCategories'
 import { ProductGrid } from './components/ProductGrid'
@@ -57,7 +57,7 @@ export default function App() {
         <About />
         <ProductCategories />
         <TrustSection />
-        <PartnerQuotes />
+        <PartnerInvitation />
         <PriceListViewer />
         <DistributorForm />
         <Contact />

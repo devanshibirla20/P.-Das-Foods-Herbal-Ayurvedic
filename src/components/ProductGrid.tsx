@@ -37,7 +37,7 @@ export function ProductGrid({ category, concern, onCategory, onOpen }: Props) {
           {visible.map((product) => (
             <Reveal key={product.id}><ProductCard product={product} onOpen={onOpen} /></Reveal>
           ))}
-          {visible.length === 0 && <p className="empty-products">{t('detailsPending')}</p>}
+          {visible.length === 0 && <p className="empty-products">{t('productsEmpty')}</p>}
         </div>
         <p className="medical-note">{t('modalDisclaimer')}</p>
       </div>

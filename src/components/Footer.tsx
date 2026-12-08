@@ -11,10 +11,6 @@ export function Footer() {
           <p>{t('footerSince')}<br />{t('footerLegal')}<br />{t('footerTagline')}</p>
           <a className="footer-top" href="#top">{t('eyebrow')} <ArrowUpRight size={15} /></a>
         </div>
-        <div className="footer-disclaimer">
-          <strong>{t('disclaimerTitle')}</strong>
-          <p>{t('disclaimerText')}</p>
-        </div>
         <div className="footer-bottom"><span>© {new Date().getFullYear()} {t('footerCopyright')}</span><span>{t('trustBadge')}</span></div>
       </div>
     </footer>
